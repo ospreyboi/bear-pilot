@@ -1,0 +1,3407 @@
+{
+  "taken_at": "2026-12-23T18:11:58+00:00",
+  "roots": {
+    "github.com/spf13/cobra": {
+      "version": "v1.10.2",
+      "depsdev_dependencies": "HTTP 404, 0 nodes",
+      "repo": "github.com/spf13/cobra",
+      "scorecard": {
+        "score": 5.4,
+        "date": "2026-11-30",
+        "failing": [
+          "Maintained",
+          "CII-Best-Practices",
+          "Fuzzing",
+          "SAST",
+          "Branch-Protection",
+          "Pinned-Dependencies"
+        ]
+      },
+      "build": {
+        "load_errors": 0,
+        "get_all_ok": true,
+        "get_all_error": ""
+      },
+      "deps": {
+        "github.com/inconshreveable/mousetrap": {
+          "version": "v1.1.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/inconshreveable/mousetrap",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.1,
+          "failing": [
+            "Maintained",
+            "Code-Review",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "SAST",
+            "Branch-Protection"
+          ],
+          "osv_advisories": 0
+        },
+        "go.yaml.in/yaml/v3": {
+          "version": "v3.0.4",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/yaml/go-yaml",
+          "repo_source": "deps.dev",
+          "status": "no_scorecard",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/cpuguy83/go-md2man/v2": {
+          "version": "v2.0.6",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/cpuguy83/go-md2man",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.1,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/spf13/pflag": {
+          "version": "v1.0.9",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/spf13/pflag",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.3,
+          "failing": [
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "gopkg.in/check.v1": {
+          "version": "v0.0.0-20161208181325-20d25e280405",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/russross/blackfriday/v2": {
+          "version": "v2.1.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": true,
+          "repo": "github.com/russross/blackfriday",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.2,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        }
+      }
+    },
+    "github.com/gin-gonic/gin": {
+      "version": "v1.12.0",
+      "depsdev_dependencies": "HTTP 404, 0 nodes",
+      "repo": "github.com/gin-gonic/gin",
+      "scorecard": {
+        "score": 6.2,
+        "date": "2026-11-30",
+        "failing": [
+          "Token-Permissions",
+          "CII-Best-Practices",
+          "Security-Policy",
+          "Fuzzing",
+          "Pinned-Dependencies"
+        ]
+      },
+      "build": {
+        "load_errors": 0,
+        "get_all_ok": true,
+        "get_all_error": ""
+      },
+      "deps": {
+        "golang.org/x/arch": {
+          "version": "v0.22.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/twitchyliquid64/golang-asm": {
+          "version": "v0.15.1",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/twitchyliquid64/golang-asm",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.8,
+          "failing": [
+            "Code-Review",
+            "Token-Permissions",
+            "Maintained",
+            "SAST",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/quic-go/qpack": {
+          "version": "v0.6.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": "github.com/quic-go/qpack",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.7,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/net": {
+          "version": "v0.51.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 18
+        },
+        "github.com/bytedance/gopkg": {
+          "version": "v0.1.3",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/bytedance/gopkg",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.5,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/cloudwego/base64x": {
+          "version": "v0.1.6",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/cloudwego/base64x",
+          "repo_source": "deps.dev",
+          "status": "no_scorecard",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/quic-go/quic-go": {
+          "version": "v0.59.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/quic-go/quic-go",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 7.5,
+          "failing": [
+            "Code-Review",
+            "CII-Best-Practices",
+            "Branch-Protection"
+          ],
+          "osv_advisories": 2
+        },
+        "go.mongodb.org/mongo-driver/v2": {
+          "version": "v2.5.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/mongodb/mongo-go-driver",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 7.5,
+          "failing": [
+            "CII-Best-Practices",
+            "Vulnerabilities",
+            "Signed-Releases",
+            "Branch-Protection"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/goccy/go-yaml": {
+          "version": "v1.19.2",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/goccy/go-yaml",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.5,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Branch-Protection",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/kr/text": {
+          "version": "v0.2.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/kr/text",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.3,
+          "failing": [
+            "Code-Review",
+            "Pinned-Dependencies",
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "google.golang.org/protobuf": {
+          "version": "v1.36.10",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "gopkg.in/yaml.v3": {
+          "version": "v3.0.1",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "golang.org/x/text": {
+          "version": "v0.34.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 2
+        },
+        "go.uber.org/mock": {
+          "version": "v0.6.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/uber/mock",
+          "repo_source": "deps.dev",
+          "status": "no_scorecard",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "golang.org/x/sys": {
+          "version": "v0.41.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 1
+        },
+        "github.com/go-playground/locales": {
+          "version": "v0.14.1",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": "github.com/go-playground/locales",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.2,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/crypto": {
+          "version": "v0.48.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 30
+        },
+        "github.com/go-playground/validator/v10": {
+          "version": "v10.30.1",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/go-playground/validator",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 5.3,
+          "failing": [
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/modern-go/reflect2": {
+          "version": "v1.0.2",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/modern-go/reflect2",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.5,
+          "failing": [
+            "Maintained",
+            "Code-Review",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Security-Policy",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/klauspost/cpuid/v2": {
+          "version": "v2.3.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/klauspost/cpuid",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.9,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "Signed-Releases",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/gin-contrib/sse": {
+          "version": "v1.1.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/gin-contrib/sse",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.4,
+          "failing": [
+            "Code-Review",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/pmezard/go-difflib": {
+          "version": "v1.0.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/pmezard/go-difflib",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.1,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/json-iterator/go": {
+          "version": "v1.1.12",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/json-iterator/go",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.3,
+          "failing": [
+            "Maintained",
+            "Code-Review",
+            "Pinned-Dependencies",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/goccy/go-json": {
+          "version": "v0.10.5",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/goccy/go-json",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.2,
+          "failing": [
+            "Code-Review",
+            "Security-Policy",
+            "CII-Best-Practices",
+            "Branch-Protection",
+            "SAST",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/ugorji/go/codec": {
+          "version": "v1.3.1",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/ugorji/go",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.2,
+          "failing": [
+            "Maintained",
+            "Code-Review",
+            "Token-Permissions",
+            "Pinned-Dependencies",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/davecgh/go-spew": {
+          "version": "v1.1.1",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/davecgh/go-spew",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.9,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/gabriel-vasile/mimetype": {
+          "version": "v1.4.12",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": "github.com/gabriel-vasile/mimetype",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 8.6,
+          "failing": [
+            "Branch-Protection"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/go-playground/universal-translator": {
+          "version": "v0.18.1",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": "github.com/go-playground/universal-translator",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.1,
+          "failing": [
+            "Code-Review",
+            "Token-Permissions",
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/leodido/go-urn": {
+          "version": "v1.4.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": "github.com/leodido/go-urn",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.8,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Security-Policy",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/mattn/go-isatty": {
+          "version": "v0.0.20",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/mattn/go-isatty",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.2,
+          "failing": [
+            "Code-Review",
+            "Token-Permissions",
+            "Maintained",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Security-Policy",
+            "Pinned-Dependencies",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/stretchr/testify": {
+          "version": "v1.11.1",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/stretchr/testify",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 5.6,
+          "failing": [
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/modern-go/concurrent": {
+          "version": "v0.0.0-20180306012644-bacd9c7ef1dd",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/modern-go/concurrent",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2,
+          "failing": [
+            "Maintained",
+            "Code-Review",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/pelletier/go-toml/v2": {
+          "version": "v2.2.4",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/pelletier/go-toml",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.8,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Signed-Releases",
+            "Branch-Protection",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/bytedance/sonic": {
+          "version": "v1.15.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/bytedance/sonic",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.4,
+          "failing": [
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/bytedance/sonic/loader": {
+          "version": "v0.5.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/bytedance/sonic",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.4,
+          "failing": [
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 0
+        },
+        "rsc.io/pdf": {
+          "version": "v0.1.1",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/rsc/pdf",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.1,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 1
+        },
+        "golang.org/x/term": {
+          "version": "v0.40.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "golang.org/x/sync": {
+          "version": "v0.19.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/kr/pretty": {
+          "version": "v0.3.1",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/kr/pretty",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.8,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/tools": {
+          "version": "v0.41.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/jordanlewis/gcassert": {
+          "version": "v0.0.0-20250430164644-389ef753e22e",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/jordanlewis/gcassert",
+          "repo_source": "deps.dev",
+          "status": "no_scorecard",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "gopkg.in/check.v1": {
+          "version": "v1.0.0-20201130134442-10cb98267c6c",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/rogpeppe/go-internal": {
+          "version": "v1.10.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/rogpeppe/go-internal",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.7,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Pinned-Dependencies",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/mod": {
+          "version": "v0.32.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 2
+        },
+        "github.com/xdg-go/pbkdf2": {
+          "version": "v1.0.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/xdg-go/pbkdf2",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.8,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "SAST",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/xdg-go/scram": {
+          "version": "v1.2.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/xdg-go/scram",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 5.4,
+          "failing": [
+            "Code-Review",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Pinned-Dependencies",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/youmark/pkcs8": {
+          "version": "v0.0.0-20240726163527-a2c0da244d78",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/youmark/pkcs8",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.6,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/google/go-cmp": {
+          "version": "v0.7.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/google/go-cmp",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 8.3,
+          "failing": [
+            "CII-Best-Practices",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/klauspost/compress": {
+          "version": "v1.17.6",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/klauspost/compress",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 7.8,
+          "failing": [
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Signed-Releases",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 4
+        },
+        "github.com/xdg-go/stringprep": {
+          "version": "v1.0.4",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/xdg-go/stringprep",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4,
+          "failing": [
+            "Code-Review",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Pinned-Dependencies",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/golang/protobuf": {
+          "version": "v1.5.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/golang/protobuf",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.1,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "Security-Policy",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/go-playground/assert/v2": {
+          "version": "v2.2.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/go-playground/assert",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "SAST",
+            "Branch-Protection"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/google/gofuzz": {
+          "version": "v1.0.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/google/gofuzz",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.2,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/stretchr/objx": {
+          "version": "v0.5.2",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/stretchr/objx",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.8,
+          "failing": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        }
+      }
+    },
+    "github.com/sirupsen/logrus": {
+      "version": "v1.10.2",
+      "depsdev_dependencies": "HTTP 404, 0 nodes",
+      "repo": "github.com/sirupsen/logrus",
+      "scorecard": {
+        "score": 5.6,
+        "date": "2026-11-30",
+        "failing": [
+          "Code-Review",
+          "CII-Best-Practices",
+          "Security-Policy",
+          "Fuzzing",
+          "Branch-Protection",
+          "SAST"
+        ]
+      },
+      "build": {
+        "load_errors": 0,
+        "get_all_ok": true,
+        "get_all_error": ""
+      },
+      "deps": {
+        "golang.org/x/sys": {
+          "version": "v0.13.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 1
+        },
+        "go.yaml.in/yaml/v3": {
+          "version": "v3.0.5",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": "github.com/yaml/go-yaml",
+          "repo_source": "deps.dev",
+          "status": "no_scorecard",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/stretchr/testify": {
+          "version": "v1.12.1",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/stretchr/testify",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 5.6,
+          "failing": [
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/stretchr/objx": {
+          "version": "v0.5.3",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/stretchr/objx",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.8,
+          "failing": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        }
+      }
+    },
+    "github.com/stretchr/testify": {
+      "version": "v1.12.1",
+      "depsdev_dependencies": "HTTP 404, 0 nodes",
+      "repo": "github.com/stretchr/testify",
+      "scorecard": {
+        "score": 5.6,
+        "date": "2026-11-30",
+        "failing": [
+          "Token-Permissions",
+          "CII-Best-Practices",
+          "Security-Policy",
+          "Fuzzing",
+          "SAST"
+        ]
+      },
+      "build": {
+        "load_errors": 0,
+        "get_all_ok": true,
+        "get_all_error": ""
+      },
+      "deps": {
+        "github.com/stretchr/objx": {
+          "version": "v0.5.3",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/stretchr/objx",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.8,
+          "failing": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "go.yaml.in/yaml/v3": {
+          "version": "v3.0.5",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/yaml/go-yaml",
+          "repo_source": "deps.dev",
+          "status": "no_scorecard",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        }
+      }
+    },
+    "go.uber.org/zap": {
+      "version": "v1.28.0",
+      "depsdev_dependencies": "HTTP 404, 0 nodes",
+      "repo": "github.com/uber-go/zap",
+      "scorecard": {
+        "score": 6.5,
+        "date": "2026-12-21",
+        "failing": [
+          "Maintained",
+          "CII-Best-Practices",
+          "Security-Policy",
+          "Pinned-Dependencies"
+        ]
+      },
+      "build": {
+        "load_errors": 0,
+        "get_all_ok": true,
+        "get_all_error": ""
+      },
+      "deps": {
+        "go.uber.org/multierr": {
+          "version": "v1.10.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/uber-go/multierr",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.2,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "SAST",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 0
+        },
+        "gopkg.in/yaml.v3": {
+          "version": "v3.0.1",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/stretchr/testify": {
+          "version": "v1.8.1",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/stretchr/testify",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 5.6,
+          "failing": [
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "go.uber.org/goleak": {
+          "version": "v1.3.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/uber-go/goleak",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 5.8,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 0
+        },
+        "go.yaml.in/yaml/v3": {
+          "version": "v3.0.4",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/yaml/go-yaml",
+          "repo_source": "deps.dev",
+          "status": "no_scorecard",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/pmezard/go-difflib": {
+          "version": "v1.0.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/pmezard/go-difflib",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.1,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/davecgh/go-spew": {
+          "version": "v1.1.1",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/davecgh/go-spew",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.9,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/kr/text": {
+          "version": "v0.2.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/kr/text",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.3,
+          "failing": [
+            "Code-Review",
+            "Pinned-Dependencies",
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        }
+      }
+    },
+    "github.com/prometheus/client_golang": {
+      "version": "v1.25.0",
+      "depsdev_dependencies": "HTTP 404, 0 nodes",
+      "repo": "github.com/prometheus/client_golang",
+      "scorecard": {
+        "score": 7.2,
+        "date": "2026-12-20T01:25:20Z",
+        "failing": [
+          "Token-Permissions",
+          "CII-Best-Practices",
+          "Vulnerabilities",
+          "Fuzzing"
+        ]
+      },
+      "build": {
+        "load_errors": 0,
+        "get_all_ok": true,
+        "get_all_error": ""
+      },
+      "deps": {
+        "github.com/prometheus/client_model": {
+          "version": "v0.6.3",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/prometheus/client_model",
+          "repo_source": "deps.dev",
+          "status": "no_scorecard",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/beorn7/perks": {
+          "version": "v1.0.1",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/beorn7/perks",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.1,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Security-Policy",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/net": {
+          "version": "v0.59.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 9
+        },
+        "go.uber.org/goleak": {
+          "version": "v1.3.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/uber-go/goleak",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 5.8,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/google/uuid": {
+          "version": "v1.6.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/google/uuid",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.9,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/jpillora/backoff": {
+          "version": "v1.0.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/jpillora/backoff",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.6,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "google.golang.org/protobuf": {
+          "version": "v1.36.12",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/prometheus/procfs": {
+          "version": "v0.22.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/prometheus/procfs",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 7.1,
+          "failing": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/text": {
+          "version": "v0.42.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/munnerz/goautoneg": {
+          "version": "v0.0.0-20191010083416-a7dc8b61c822",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": "github.com/munnerz/goautoneg",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.1,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/klauspost/compress": {
+          "version": "v1.20.1",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/klauspost/compress",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 7.8,
+          "failing": [
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Signed-Releases",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 2
+        },
+        "golang.org/x/sys": {
+          "version": "v0.48.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/kylelemons/godebug": {
+          "version": "v1.1.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/kylelemons/godebug",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2,
+          "failing": [
+            "Maintained",
+            "Code-Review",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/modern-go/reflect2": {
+          "version": "v1.0.2",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/modern-go/reflect2",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.5,
+          "failing": [
+            "Maintained",
+            "Code-Review",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Security-Policy",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/mwitkow/go-conntrack": {
+          "version": "v0.0.0-20190716064945-2f068394615f",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/mwitkow/go-conntrack",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.1,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/google/go-cmp": {
+          "version": "v0.7.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/google/go-cmp",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 8.3,
+          "failing": [
+            "CII-Best-Practices",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/json-iterator/go": {
+          "version": "v1.1.12",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/json-iterator/go",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.3,
+          "failing": [
+            "Maintained",
+            "Code-Review",
+            "Pinned-Dependencies",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/cespare/xxhash/v2": {
+          "version": "v2.3.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/cespare/xxhash",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/oauth2": {
+          "version": "v0.37.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/prometheus/common": {
+          "version": "v0.72.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/prometheus/common",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 9,
+          "failing": [
+            "CII-Best-Practices",
+            "Fuzzing"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/modern-go/concurrent": {
+          "version": "v0.0.0-20180306012644-bacd9c7ef1dd",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/modern-go/concurrent",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2,
+          "failing": [
+            "Maintained",
+            "Code-Review",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/golang-jwt/jwt/v5": {
+          "version": "v5.3.1",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/golang-jwt/jwt",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 8.1,
+          "failing": [
+            "CII-Best-Practices",
+            "Fuzzing"
+          ],
+          "osv_advisories": 0
+        },
+        "go.yaml.in/yaml/v2": {
+          "version": "v2.4.4",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/yaml/go-yaml",
+          "repo_source": "deps.dev",
+          "status": "no_scorecard",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/golang/protobuf": {
+          "version": "v1.5.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/golang/protobuf",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.1,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "Security-Policy",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/sync": {
+          "version": "v0.22.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/google/gofuzz": {
+          "version": "v1.0.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/google/gofuzz",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.2,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/stretchr/testify": {
+          "version": "v1.12.1",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/stretchr/testify",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 5.6,
+          "failing": [
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/davecgh/go-spew": {
+          "version": "v1.1.1",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/davecgh/go-spew",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.9,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "go.yaml.in/yaml/v3": {
+          "version": "v3.0.5",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/yaml/go-yaml",
+          "repo_source": "deps.dev",
+          "status": "no_scorecard",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/julienschmidt/httprouter": {
+          "version": "v1.3.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/julienschmidt/httprouter",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.5,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Security-Policy",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/xhit/go-str2duration/v2": {
+          "version": "v2.1.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/xhit/go-str2duration",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.7,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/alecthomas/kingpin/v2": {
+          "version": "v2.4.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/alecthomas/kingpin",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.7,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Pinned-Dependencies",
+            "Fuzzing",
+            "Security-Policy",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/alecthomas/units": {
+          "version": "v0.0.0-20240927000941-0f3dac36c52b",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/alecthomas/units",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.8,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/stretchr/objx": {
+          "version": "v0.1.0",
+          "depth": 3,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/stretchr/objx",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.8,
+          "failing": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/pmezard/go-difflib": {
+          "version": "v1.0.0",
+          "depth": 3,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/pmezard/go-difflib",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.1,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        }
+      }
+    },
+    "github.com/spf13/viper": {
+      "version": "v1.21.0",
+      "depsdev_dependencies": "HTTP 404, 0 nodes",
+      "repo": "github.com/spf13/viper",
+      "scorecard": {
+        "score": 4.4,
+        "date": "2026-11-30",
+        "failing": [
+          "Code-Review",
+          "Maintained",
+          "Token-Permissions",
+          "CII-Best-Practices",
+          "Fuzzing",
+          "Security-Policy",
+          "SAST"
+        ]
+      },
+      "build": {
+        "load_errors": 0,
+        "get_all_ok": true,
+        "get_all_error": ""
+      },
+      "deps": {
+        "github.com/sagikazarmark/locafero": {
+          "version": "v0.11.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/sagikazarmark/locafero",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 8.2,
+          "failing": [
+            "Code-Review",
+            "CII-Best-Practices",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/spf13/cast": {
+          "version": "v1.10.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/spf13/cast",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.9,
+          "failing": [
+            "CII-Best-Practices",
+            "SAST",
+            "Fuzzing",
+            "Security-Policy",
+            "Branch-Protection",
+            "CI-Tests"
+          ],
+          "osv_advisories": 0
+        },
+        "gopkg.in/yaml.v3": {
+          "version": "v3.0.1",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/spf13/pflag": {
+          "version": "v1.0.10",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/spf13/pflag",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.3,
+          "failing": [
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/sourcegraph/conc": {
+          "version": "v0.3.1-0.20240121214520-5f936abd7ae8",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": "github.com/sourcegraph/conc",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.5,
+          "failing": [
+            "Token-Permissions",
+            "Maintained",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Security-Policy",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/stretchr/testify": {
+          "version": "v1.11.1",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/stretchr/testify",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 5.6,
+          "failing": [
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/pelletier/go-toml/v2": {
+          "version": "v2.2.4",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/pelletier/go-toml",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.8,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Signed-Releases",
+            "Branch-Protection",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/fsnotify/fsnotify": {
+          "version": "v1.9.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/fsnotify/fsnotify",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.4,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "SAST",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/go-viper/mapstructure/v2": {
+          "version": "v2.4.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/go-viper/mapstructure",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 7.5,
+          "failing": [
+            "CII-Best-Practices",
+            "SAST",
+            "Security-Policy",
+            "Fuzzing",
+            "CI-Tests"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/google/go-cmp": {
+          "version": "v0.6.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/google/go-cmp",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 8.3,
+          "failing": [
+            "CII-Best-Practices",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/sys": {
+          "version": "v0.29.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 1
+        },
+        "go.yaml.in/yaml/v3": {
+          "version": "v3.0.4",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/yaml/go-yaml",
+          "repo_source": "deps.dev",
+          "status": "no_scorecard",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/subosito/gotenv": {
+          "version": "v1.6.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/subosito/gotenv",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.2,
+          "failing": [
+            "Maintained",
+            "Code-Review",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/pmezard/go-difflib": {
+          "version": "v1.0.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/pmezard/go-difflib",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.1,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/text": {
+          "version": "v0.28.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 2
+        },
+        "github.com/davecgh/go-spew": {
+          "version": "v1.1.1",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/davecgh/go-spew",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.9,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/spf13/afero": {
+          "version": "v1.15.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/spf13/afero",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 5.8,
+          "failing": [
+            "Code-Review",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Branch-Protection",
+            "Fuzzing",
+            "SAST",
+            "Vulnerabilities"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/kr/pretty": {
+          "version": "v0.3.1",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/kr/pretty",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.8,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/frankban/quicktest": {
+          "version": "v1.14.6",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/frankban/quicktest",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/rogpeppe/go-internal": {
+          "version": "v1.9.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/rogpeppe/go-internal",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.7,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Pinned-Dependencies",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/kr/text": {
+          "version": "v0.2.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/kr/text",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.3,
+          "failing": [
+            "Code-Review",
+            "Pinned-Dependencies",
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "gopkg.in/check.v1": {
+          "version": "v1.0.0-20190902080502-41f04d3bba15",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "golang.org/x/sync": {
+          "version": "v0.16.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "golang.org/x/mod": {
+          "version": "v0.26.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 2
+        },
+        "golang.org/x/tools": {
+          "version": "v0.35.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        }
+      }
+    },
+    "google.golang.org/grpc": {
+      "version": "v1.86.0",
+      "depsdev_dependencies": "HTTP 404, 0 nodes",
+      "repo": "github.com/grpc/grpc-go",
+      "scorecard": {
+        "score": 8.5,
+        "date": "2026-11-30",
+        "failing": [
+          "CII-Best-Practices",
+          "Pinned-Dependencies"
+        ]
+      },
+      "build": {
+        "load_errors": 70,
+        "get_all_ok": false,
+        "get_all_error": "ustomloadbalancer/client/customroundrobin imports\n\tgoogle.golang.org/grpc/balancer/pickfirst/pickfirstleaf: cannot find module providing package google.golang.org/grpc/balancer/pickfirst/pickfirstleaf"
+      },
+      "deps": {
+        "go.opentelemetry.io/otel/sdk/metric": {
+          "version": "v1.47.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/open-telemetry/opentelemetry-go",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 9.4,
+          "failing": [
+            "Branch-Protection"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/go-jose/go-jose/v4": {
+          "version": "v4.1.5",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/go-jose/go-jose",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.6,
+          "failing": [
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 2
+        },
+        "golang.org/x/net": {
+          "version": "v0.60.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 4
+        },
+        "github.com/google/uuid": {
+          "version": "v1.6.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/google/uuid",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.9,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/envoyproxy/go-control-plane/ratelimit": {
+          "version": "v0.1.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/envoyproxy/go-control-plane",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.9,
+          "failing": [
+            "Code-Review",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection"
+          ],
+          "osv_advisories": 0
+        },
+        "go.opentelemetry.io/otel": {
+          "version": "v1.47.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/open-telemetry/opentelemetry-go",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 9.4,
+          "failing": [
+            "Branch-Protection"
+          ],
+          "osv_advisories": 0
+        },
+        "go.opentelemetry.io/otel/metric": {
+          "version": "v1.47.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/open-telemetry/opentelemetry-go",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 9.4,
+          "failing": [
+            "Branch-Protection"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp": {
+          "version": "v1.38.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/googlecloudplatform/opentelemetry-operations-go",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 7.9,
+          "failing": [
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing"
+          ],
+          "osv_advisories": 0
+        },
+        "google.golang.org/protobuf": {
+          "version": "v1.36.12",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/envoyproxy/protoc-gen-validate": {
+          "version": "v1.3.3",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/envoyproxy/protoc-gen-validate",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.7,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Signed-Releases",
+            "Security-Policy",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/text": {
+          "version": "v0.42.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "go.opentelemetry.io/contrib/detectors/gcp": {
+          "version": "v1.46.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/open-telemetry/opentelemetry-go-contrib",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 9.2,
+          "failing": [
+            "CII-Best-Practices",
+            "Branch-Protection"
+          ],
+          "osv_advisories": 0
+        },
+        "go.opentelemetry.io/otel/trace": {
+          "version": "v1.47.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/open-telemetry/opentelemetry-go",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 9.4,
+          "failing": [
+            "Branch-Protection"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/sys": {
+          "version": "v0.48.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "go.opentelemetry.io/auto/sdk": {
+          "version": "v1.2.1",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/open-telemetry/opentelemetry-go-instrumentation",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 7.9,
+          "failing": [
+            "CII-Best-Practices",
+            "Vulnerabilities",
+            "Fuzzing",
+            "Branch-Protection"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/envoyproxy/go-control-plane/envoy": {
+          "version": "v1.40.1-0.20261014170222-9c4befd3c419",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/envoyproxy/go-control-plane",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.9,
+          "failing": [
+            "Code-Review",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/planetscale/vtprotobuf": {
+          "version": "v0.6.1-0.20240319094008-0393e58bdf10",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/planetscale/vtprotobuf",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 5.5,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing"
+          ],
+          "osv_advisories": 0
+        },
+        "cel.dev/expr": {
+          "version": "v0.25.3",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/cel-expr/cel-spec",
+          "repo_source": "deps.dev",
+          "status": "no_scorecard",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "cloud.google.com/go/compute/metadata": {
+          "version": "v0.10.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/googleapis/google-cloud-go",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 8.5,
+          "failing": [
+            "CII-Best-Practices",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "google.golang.org/genproto/googleapis/rpc": {
+          "version": "v0.0.0-20260921155816-b14227669459",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/googleapis/go-genproto",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 8.1,
+          "failing": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/envoyproxy/go-control-plane": {
+          "version": "v0.14.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/envoyproxy/go-control-plane",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.9,
+          "failing": [
+            "Code-Review",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/google/go-cmp": {
+          "version": "v0.7.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/google/go-cmp",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 8.3,
+          "failing": [
+            "CII-Best-Practices",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/go-logr/logr": {
+          "version": "v1.4.4",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/go-logr/logr",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 8.3,
+          "failing": [
+            "CII-Best-Practices",
+            "Fuzzing"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/cespare/xxhash/v2": {
+          "version": "v2.3.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/cespare/xxhash",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/cncf/xds/go": {
+          "version": "v0.0.0-20260202195803-dba9d589def2",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/cncf/xds",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.1,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Security-Policy",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/oauth2": {
+          "version": "v0.37.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/go-logr/stdr": {
+          "version": "v1.2.2",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/go-logr/stdr",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.3,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "go.opentelemetry.io/otel/sdk": {
+          "version": "v1.47.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/open-telemetry/opentelemetry-go",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 9.4,
+          "failing": [
+            "Branch-Protection"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/golang/glog": {
+          "version": "v1.2.5",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/golang/glog",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Security-Policy",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "go.opentelemetry.io/otel/log": {
+          "version": "v1.47.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/open-telemetry/opentelemetry-go",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 9.4,
+          "failing": [
+            "Branch-Protection"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/golang/protobuf": {
+          "version": "v1.5.4",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/golang/protobuf",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.1,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "Security-Policy",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "google.golang.org/genproto/googleapis/api": {
+          "version": "v0.0.0-20260921155816-b14227669459",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/googleapis/go-genproto",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 8.1,
+          "failing": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/sync": {
+          "version": "v0.23.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/spiffe/go-spiffe/v2": {
+          "version": "v2.8.2",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/spiffe/go-spiffe",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 6.7,
+          "failing": [
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "gonum.org/v1/gonum": {
+          "version": "v0.17.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/gonum/gonum",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 5.7,
+          "failing": [
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Branch-Protection",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/term": {
+          "version": "v0.46.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "golang.org/x/crypto": {
+          "version": "v0.57.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 1
+        },
+        "golang.org/x/mod": {
+          "version": "v0.41.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "golang.org/x/tools": {
+          "version": "v0.49.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        }
+      }
+    },
+    "github.com/labstack/echo/v4": {
+      "version": "v4.16.6",
+      "depsdev_dependencies": "HTTP 404, 0 nodes",
+      "repo": "github.com/labstack/echo",
+      "scorecard": {
+        "score": 6.2,
+        "date": "2026-11-30",
+        "failing": [
+          "Code-Review",
+          "Pinned-Dependencies",
+          "CII-Best-Practices",
+          "Fuzzing",
+          "Branch-Protection",
+          "SAST"
+        ]
+      },
+      "build": {
+        "load_errors": 0,
+        "get_all_ok": true,
+        "get_all_error": ""
+      },
+      "deps": {
+        "gopkg.in/yaml.v3": {
+          "version": "v3.0.1",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/mattn/go-colorable": {
+          "version": "v0.1.15",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": "github.com/mattn/go-colorable",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 4.5,
+          "failing": [
+            "Maintained",
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Branch-Protection",
+            "Security-Policy",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/net": {
+          "version": "v0.60.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 4
+        },
+        "github.com/stretchr/testify": {
+          "version": "v1.11.1",
+          "depth": 1,
+          "direct": true,
+          "compiled": false,
+          "repo": "github.com/stretchr/testify",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 5.6,
+          "failing": [
+            "Token-Permissions",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/mattn/go-isatty": {
+          "version": "v0.0.22",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": "github.com/mattn/go-isatty",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.2,
+          "failing": [
+            "Code-Review",
+            "Token-Permissions",
+            "Maintained",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Security-Policy",
+            "Pinned-Dependencies",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/valyala/bytebufferpool": {
+          "version": "v1.0.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": "github.com/valyala/bytebufferpool",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.3,
+          "failing": [
+            "Maintained",
+            "Code-Review",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "SAST",
+            "Branch-Protection"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/text": {
+          "version": "v0.42.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "github.com/valyala/fasttemplate": {
+          "version": "v1.2.2",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/valyala/fasttemplate",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.3,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/time": {
+          "version": "v0.15.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "golang.org/x/sys": {
+          "version": "v0.48.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "golang.org/x/crypto": {
+          "version": "v0.57.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 1
+        },
+        "github.com/labstack/gommon": {
+          "version": "v0.5.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/labstack/gommon",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 3.2,
+          "failing": [
+            "Code-Review",
+            "Token-Permissions",
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/pmezard/go-difflib": {
+          "version": "v1.0.0",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/pmezard/go-difflib",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.1,
+          "failing": [
+            "Code-Review",
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "github.com/davecgh/go-spew": {
+          "version": "v1.1.1",
+          "depth": 1,
+          "direct": false,
+          "compiled": false,
+          "repo": "github.com/davecgh/go-spew",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 2.9,
+          "failing": [
+            "Maintained",
+            "CII-Best-Practices",
+            "Security-Policy",
+            "Fuzzing",
+            "Branch-Protection",
+            "SAST"
+          ],
+          "osv_advisories": 0
+        },
+        "golang.org/x/term": {
+          "version": "v0.46.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "golang.org/x/sync": {
+          "version": "v0.23.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "golang.org/x/mod": {
+          "version": "v0.41.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        },
+        "golang.org/x/tools": {
+          "version": "v0.49.0",
+          "depth": 2,
+          "direct": false,
+          "compiled": false,
+          "repo": null,
+          "repo_source": "unmapped",
+          "status": "no_repo",
+          "score": null,
+          "failing": [],
+          "osv_advisories": 0
+        }
+      }
+    },
+    "github.com/aws/aws-sdk-go-v2": {
+      "version": "v1.51.2",
+      "depsdev_dependencies": "HTTP 404, 0 nodes",
+      "repo": "github.com/aws/aws-sdk-go-v2",
+      "scorecard": {
+        "score": 6.4,
+        "date": "2026-11-30",
+        "failing": [
+          "Code-Review",
+          "CII-Best-Practices",
+          "Fuzzing",
+          "Pinned-Dependencies"
+        ]
+      },
+      "build": {
+        "load_errors": 0,
+        "get_all_ok": true,
+        "get_all_error": ""
+      },
+      "deps": {
+        "github.com/aws/smithy-go": {
+          "version": "v1.32.0",
+          "depth": 1,
+          "direct": true,
+          "compiled": true,
+          "repo": "github.com/aws/smithy-go",
+          "repo_source": "deps.dev",
+          "status": "scored",
+          "score": 7.2,
+          "failing": [
+            "CII-Best-Practices",
+            "Branch-Protection",
+            "Pinned-Dependencies"
+          ],
+          "osv_advisories": 0
+        }
+      }
+    }
+  }
+}

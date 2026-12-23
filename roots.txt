@@ -1,0 +1,13 @@
+# One Go module per line. Optionally pin a version with @vX.Y.Z (default: latest).
+# Popular libraries from different domains: CLI, web, logging, testing, observability, config, RPC, cloud.
+github.com/spf13/cobra
+github.com/gin-gonic/gin
+github.com/sirupsen/logrus
+github.com/stretchr/testify
+go.uber.org/zap
+github.com/prometheus/client_golang
+github.com/spf13/viper
+google.golang.org/grpc
+github.com/labstack/echo/v4
+github.com/aws/aws-sdk-go-v2
+ 
